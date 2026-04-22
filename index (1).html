@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Kalkulator Kicau Mania</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- VIDEO (SUDAH ADA SUARA) -->
+  <video id="gambar" width="220" playsinline preload="auto">
+    <source src="https://raw.githubusercontent.com/carlo-pop/video-kicau.mp4/main/kicau.mp4" type="video/mp4">
+  </video>
+
+  <h2>Kalkulator Luas Persegi</h2>
+
+  <input type="text" id="display" readonly placeholder="0">
+
+  <div class="buttons">
+    <button onclick="tambahAngka(1)">1</button>
+    <button onclick="tambahAngka(2)">2</button>
+    <button onclick="tambahAngka(3)">3</button>
+
+    <button onclick="tambahAngka(4)">4</button>
+    <button onclick="tambahAngka(5)">5</button>
+    <button onclick="tambahAngka(6)">6</button>
+
+    <button onclick="tambahAngka(7)">7</button>
+    <button onclick="tambahAngka(8)">8</button>
+    <button onclick="tambahAngka(9)">9</button>
+
+    <button onclick="tambahAngka(0)">0</button>
+    <button onclick="hapus()">C</button>
+    <button class="hitung" onclick="hitungLuas()">=</button>
+  </div>
+
+  <p id="hasil"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

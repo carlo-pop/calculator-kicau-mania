@@ -1,0 +1,90 @@
+body {
+  font-family: Arial;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: rgba(255,255,255,0.1);
+  padding: 25px;
+  border-radius: 20px;
+  width: 300px;
+  text-align: center;
+  color: white;
+}
+
+/* VIDEO */
+#gambar {
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+/* ANIMASI JEDAG */
+#gambar.aktif {
+  animation: jedag 0.12s infinite;
+  filter: drop-shadow(0 0 25px #ff00ff);
+}
+
+@keyframes jedag {
+  0% { transform: scale(1) rotate(0deg); }
+  25% { transform: scale(1.25) rotate(6deg); }
+  50% { transform: scale(1.1) rotate(0deg); }
+  75% { transform: scale(1.25) rotate(-6deg); }
+  100% { transform: scale(1) rotate(0deg); }
+}
+
+#display {
+  width: 90%;
+  padding: 10px;
+  margin-bottom: 15px;
+  font-size: 18px;
+  text-align: right;
+  border-radius: 10px;
+  border: none;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+button {
+  padding: 15px;
+  border-radius: 12px;
+  border: none;
+  background: rgba(255,255,255,0.2);
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+button:active {
+  transform: scale(0.9);
+}
+
+.hitung {
+  background: linear-gradient(45deg, #ff416c, #ff4b2b);
+  grid-column: span 3;
+}
+
+#hasil {
+  margin-top: 15px;
+  opacity: 0;
+}
+
+#hasil.show {
+  animation: muncul 0.5s forwards;
+}
+
+@keyframes muncul {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
